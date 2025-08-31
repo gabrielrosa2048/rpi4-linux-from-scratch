@@ -1,0 +1,20 @@
+# Ignora conteúdos gerados
+/bootloader/**
+/kernel/**
+/rootfs/**
+/toolchain/**
+/utils/**
+
+# Mantém as pastas (placeholders)
+/bootloader/.gitkeep
+/kernel/.gitkeep
+/rootfs/.gitkeep
+/toolchain/.gitkeep
+/utils/.gitkeep
+
+# Re-inclui os .gitkeep
+!/bootloader/.gitkeep
+!/kernel/.gitkeep
+!/rootfs/.gitkeep
+!/toolchain/.gitkeep
+!/utils/.gitkeep
